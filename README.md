@@ -1,6 +1,6 @@
 # FastAPI Blog
 
-An async FastAPI blog (built from the Corey Schafer tutorial series) hardened
+An async FastAPI blog hardened
 into a production-ready app: httpOnly-cookie JWT auth with CSRF protection,
 private S3 profile pictures served through short-lived pre-signed URLs, and a
 full Docker deployment.
