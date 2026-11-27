@@ -56,12 +56,12 @@ This link will expire in {settings.reset_expire_token_mins} minutes.
 If you didn't request this, you can safely ignore this email.
 
 Best regards,
-The FastAPI Blog Team
+The Blogg Team
 """
 
     await send_email(
         to_email=to_email,
-        subject="Reset Your Password - FastAPI Blog",
+        subject="Reset Your Password - Blogg",
         plain_text=plain_text,
         html_content=html_content,
     )
