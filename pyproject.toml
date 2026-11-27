@@ -18,7 +18,7 @@ dependencies = [
     "pydantic-settings>=2.14,<3",
     "PyJWT>=2.13",
     "python-multipart>=0.0.26",
-    "SQLAlchemy>=2.0,<3",
+    "SQLAlchemy[asyncio]>=2.0,<3",
     "uvicorn[standard]>=0.46",
 ]
 
