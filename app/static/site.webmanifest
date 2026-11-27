@@ -1,7 +1,7 @@
 {
-  "name": "FastAPI Blog",
-  "short_name": "FastAPI Blog",
-  "description": "FastAPI Tutorial",
+  "name": "Blogg",
+  "short_name": "Blogg",
+  "description": "Blogg app",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
